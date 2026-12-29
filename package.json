@@ -1,0 +1,7 @@
+{
+  "name": "agora-token-vercel",
+  "version": "1.0.0",
+  "dependencies": {
+    "agora-token": "^2.0.3"
+  }
+}
